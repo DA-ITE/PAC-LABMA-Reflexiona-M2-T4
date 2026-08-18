@@ -1,0 +1,387 @@
+<div id="sise-foro-reflexion">
+
+<style>
+#sise-foro-reflexion{
+  --red:#FF0050;
+  --dark:#231F20;
+  --soft:#FFF1F5;
+  --border:#F7D4E0;
+  --gray:#555;
+  font-family:Arial, sans-serif;
+  width:100%;
+  margin:0;
+  color:var(--dark);
+}
+
+#sise-foro-reflexion *{
+  box-sizing:border-box;
+}
+
+#sise-foro-reflexion .foro-card{
+  background:linear-gradient(135deg,#231F20 0%,#30292B 55%,#FF0050 180%);
+  color:white;
+  border-radius:12px;
+  padding:34px;
+  position:relative;
+  overflow:hidden;
+}
+
+#sise-foro-reflexion .foro-card:after{
+  content:"";
+  position:absolute;
+  width:280px;
+  height:280px;
+  border:2px solid rgba(255,255,255,.12);
+  border-radius:50%;
+  right:-90px;
+  top:-100px;
+}
+
+#sise-foro-reflexion .title-row{
+  display:flex;
+  gap:16px;
+  align-items:flex-start;
+  position:relative;
+  z-index:2;
+}
+
+#sise-foro-reflexion .title-icon{
+  width:54px;
+  height:54px;
+  min-width:54px;
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+#sise-foro-reflexion svg{
+  width:30px;
+  height:30px;
+  stroke:var(--red);
+  fill:none;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+#sise-foro-reflexion h2{
+  margin:0;
+  font-size:34px;
+  line-height:1.15;
+  font-weight:900;
+  color:white;
+}
+
+#sise-foro-reflexion .subtitle{
+  margin-top:10px;
+  color:#F7D4E0;
+  font-size:15px;
+  font-weight:700;
+  letter-spacing:.5px;
+}
+
+#sise-foro-reflexion .content{
+  margin-top:24px;
+  position:relative;
+  z-index:2;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+
+#sise-foro-reflexion .box{
+  background:white;
+  color:#333;
+  border-radius:10px;
+  padding:22px;
+  line-height:1.7;
+  font-size:15px;
+}
+
+#sise-foro-reflexion .box h3{
+  margin:0 0 12px;
+  color:var(--red);
+  font-size:20px;
+  font-weight:900;
+}
+
+#sise-foro-reflexion .box p{
+  margin:0 0 12px;
+}
+
+#sise-foro-reflexion .box p:last-child{
+  margin-bottom:0;
+}
+
+#sise-foro-reflexion .wide{
+  grid-column:1 / -1;
+}
+
+#sise-foro-reflexion .question-box{
+  background:var(--soft);
+  border:1px solid var(--border);
+  border-left:7px solid var(--red);
+}
+
+#sise-foro-reflexion .section-header{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:12px;
+}
+
+#sise-foro-reflexion .section-header svg{
+  width:26px;
+  height:26px;
+  min-width:26px;
+}
+
+#sise-foro-reflexion ul,
+#sise-foro-reflexion ol{
+  margin:8px 0 0;
+  padding-left:20px;
+  line-height:1.75;
+}
+
+#sise-foro-reflexion li{
+  margin-bottom:6px;
+}
+
+#sise-foro-reflexion .highlight{
+  font-size:18px;
+  font-weight:900;
+  color:var(--dark);
+  line-height:1.5;
+}
+
+#sise-foro-reflexion .quote{
+  background:#231F20;
+  color:white;
+  border-left:7px solid var(--red);
+  border-radius:10px;
+  padding:22px;
+  font-size:17px;
+  line-height:1.6;
+  font-weight:700;
+}
+
+#sise-foro-reflexion .purpose{
+  background:#FFF1F5;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:22px;
+  color:#333;
+}
+
+#sise-foro-reflexion .cta{
+  grid-column:1 / -1;
+  background:white;
+  border-radius:10px;
+  padding:24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px;
+  color:#333;
+}
+
+#sise-foro-reflexion .cta-text h3{
+  margin:0 0 6px;
+  color:var(--dark);
+  font-size:22px;
+  font-weight:900;
+}
+
+#sise-foro-reflexion .cta-text p{
+  margin:0;
+  font-size:15px;
+  line-height:1.6;
+}
+
+#sise-foro-reflexion .btn-foro{
+  display:inline-block;
+  background:var(--red);
+  color:white;
+  text-decoration:none;
+  padding:14px 24px;
+  border-radius:6px;
+  font-weight:900;
+  white-space:nowrap;
+  transition:.25s ease;
+}
+
+#sise-foro-reflexion .btn-foro:hover{
+  background:#E30048;
+}
+
+@media(max-width:850px){
+  #sise-foro-reflexion .foro-card{
+    padding:24px;
+  }
+
+  #sise-foro-reflexion h2{
+    font-size:28px;
+  }
+
+  #sise-foro-reflexion .title-row{
+    flex-direction:column;
+  }
+
+  #sise-foro-reflexion .content{
+    grid-template-columns:1fr;
+  }
+
+  #sise-foro-reflexion .wide,
+  #sise-foro-reflexion .cta{
+    grid-column:auto;
+  }
+
+  #sise-foro-reflexion .cta{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+}
+</style>
+
+<div class="foro-card">
+
+  <div class="title-row">
+    <div class="title-icon">
+      <svg viewBox="0 0 24 24">
+        <path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        <path d="M8 8h8"></path>
+        <path d="M8 12h5"></path>
+      </svg>
+    </div>
+
+    <div>
+      <h2>¿Qué hace que un recurso previo realmente prepare al estudiante para actuar en clase?</h2>
+      <div class="subtitle">Reflexiona · Tema 4</div>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <div class="box wide">
+      <div class="section-header">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 20h9"></path>
+          <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"></path>
+        </svg>
+        <h3>Bienvenido(a)</h3>
+      </div>
+
+      <p>
+        En este tema explorarás cómo diseñar una secuencia de Flipped Learning que articule la preparación autónoma con la participación activa durante la experiencia formativa. El propósito no es trasladar la exposición a un video o incorporar una herramienta digital de manera aislada, sino lograr que cada recurso cumpla una función pedagógica dentro de una secuencia coherente.
+      </p>
+
+      <p>
+        Antes de revisar microcontenidos, activación, recuperación del aprendizaje, práctica, feedback, transferencia y evaluación formativa, te invitamos a reflexionar sobre qué hace que una actividad previa realmente prepare al estudiante para actuar, tomar decisiones y aplicar lo aprendido durante la clase.
+      </p>
+    </div>
+
+    <div class="box question-box">
+      <div class="section-header">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 2-2.5 2-2.5 4"></path>
+          <path d="M12 17h.01"></path>
+        </svg>
+        <h3>Pregunta poderosa</h3>
+      </div>
+
+      <p>
+        Imagina que antes de una clase compartes un video y un Kahoot. Los estudiantes los completan, pero al iniciar la sesión no logran recuperar las ideas clave ni utilizarlas para resolver una situación nueva. Los recursos fueron revisados, pero no generaron una preparación útil para la acción.
+      </p>
+
+      <p class="highlight">
+        ¿Qué tendría que ocurrir antes, durante y después de un recurso digital para que deje de ser una actividad aislada y se convierta en parte de una secuencia Flipped que prepare al estudiante para aplicar, recibir feedback y transferir lo aprendido?
+      </p>
+    </div>
+
+    <div class="box">
+      <div class="section-header">
+        <svg viewBox="0 0 24 24">
+          <path d="M4 19V5"></path>
+          <path d="M4 19h16"></path>
+          <path d="M8 13h8"></path>
+          <path d="M8 9h5"></path>
+        </svg>
+        <h3>Profundiza tu reflexión</h3>
+      </div>
+
+      <ul>
+        <li>¿Qué función debería cumplir un microcontenido previo dentro de una secuencia Flipped?</li>
+        <li>¿Cómo podrías comprobar que el estudiante recuperó lo esencial antes de pasar a la práctica?</li>
+        <li>¿Qué criterio pedagógico utilizarías para decidir si Kahoot u otra herramienta realmente aporta al resultado de aprendizaje?</li>
+        <li>¿Cómo deberían relacionarse el resultado esperado, la pregunta o actividad, el feedback y la acción posterior del estudiante?</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <div class="section-header">
+        <svg viewBox="0 0 24 24">
+          <path d="M4 4h16v16H4z"></path>
+          <path d="M8 8h8"></path>
+          <path d="M8 12h8"></path>
+          <path d="M8 16h5"></path>
+        </svg>
+        <h3>Instrucciones de participación</h3>
+      </div>
+
+      <ol>
+        <li>
+          <strong>Publica tu reflexión inicial:</strong> elabora una respuesta de entre 100 y 150 palabras considerando la pregunta principal y al menos dos preguntas de profundización.
+        </li>
+        <li>
+          <strong>Interactúa con un compañero:</strong> lee el aporte de un colega y responde qué idea compartes, qué elemento de la secuencia fortalecerías y qué ajuste concreto ayudaría a conectar mejor recurso, práctica, feedback y transferencia.
+        </li>
+      </ol>
+    </div>
+
+    <div class="box">
+      <div class="section-header">
+        <svg viewBox="0 0 24 24">
+          <path d="M9 11l3 3L22 4"></path>
+          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+        </svg>
+        <h3>Reglas de interacción</h3>
+      </div>
+
+      <ul>
+        <li>Argumenta tus ideas desde tu experiencia profesional.</li>
+        <li>Mantén un lenguaje respetuoso y constructivo.</li>
+        <li>Evita respuestas como “Estoy de acuerdo” sin explicación.</li>
+        <li>Aporta nuevas perspectivas, ejemplos o decisiones pedagógicas que ayuden a integrar herramientas y recursos con un propósito claro.</li>
+      </ul>
+    </div>
+
+    <div class="quote wide">
+      “Una experiencia Flipped no se define por usar un video antes de clase, sino por conectar preparación, práctica, feedback y transferencia dentro de una misma secuencia de aprendizaje.”
+    </div>
+
+    <div class="purpose wide">
+      <div class="section-header">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9"></circle>
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v4"></path>
+          <path d="M12 18v4"></path>
+          <path d="M2 12h4"></path>
+          <path d="M18 12h4"></path>
+        </svg>
+        <h3>Propósito de esta actividad</h3>
+      </div>
+
+      <p>
+        Al finalizar esta reflexión podrás reconocer que el valor de Flipped Learning depende de la articulación entre preparación autónoma, recuperación, práctica, feedback, transferencia y evidencia de aprendizaje. Esta mirada inicial te preparará para seleccionar herramientas según su función pedagógica, formular preguntas situacionales y diseñar un storyboard que conecte cada momento de la secuencia con el resultado esperado.
+      </p>
+    </div>
+
+  </div>
+
+</div>
+
+</div>
